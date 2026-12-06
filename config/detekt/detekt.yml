@@ -1,0 +1,25 @@
+build:
+  maxIssues: 99999
+
+config:
+  validation: true
+
+complexity:
+  LongParameterList:
+    active: true
+  LongMethod:
+    active: true
+  CyclomaticComplexMethod:
+    active: true
+  LargeClass:
+    active: true
+  TooManyFunctions:
+    active: true
+  NestedBlockDepth:
+    active: true
+
+style:
+  MagicNumber:
+    active: true
+  WildcardImport:
+    active: false
