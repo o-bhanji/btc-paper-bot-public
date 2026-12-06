@@ -8,7 +8,7 @@ A Kotlin/JVM system for crypto trading research, paper execution, and Coinbase p
 
 ![Trading and research architecture](docs/system-architecture.svg)
 
-[View the full-size diagram and architecture guide](docs/system-architecture.md).
+[View the full-size application and AWS infrastructure diagrams](docs/system-architecture.md).
 
 ## Requirements
 

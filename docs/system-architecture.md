@@ -30,3 +30,13 @@ The local `config.json` selects paper mode, local persistence, trading disabled 
 - **Funding carry:** a separate runner manages funding and hedge legs. The source includes Coinbase and Deribit gateway components; inclusion does not imply a venue is available, deployed or live.
 
 Historical plans in `docs/` may mention Binance; those documents describe earlier work, not the current source integrations.
+
+## Conceptual AWS infrastructure
+
+![Conceptual AWS infrastructure](infrastructure-architecture.svg)
+
+[Open the full-size infrastructure diagram](infrastructure-architecture.svg) to zoom in. EventBridge rules can invoke Lambda workers, a position guardian, a funding collector and a carry runner. Lambda functions use DynamoDB for configured state and CloudWatch Logs for diagnostics. IAM roles and policies govern resource access.
+
+The deployment configuration can optionally attach functions to a VPC with NAT for static outbound access to exchange APIs. In that configuration, deployment tooling reads credentials from Secrets Manager and supplies them through Lambda configuration; it is not shown as a runtime Secrets Manager fetch. Terraform state and deployment configuration require appropriate access controls.
+
+This diagram describes service relationships in the deployment configuration, not the current live inventory, enabled schedules, or venue availability. The private deployment configuration is not included in this repository.
