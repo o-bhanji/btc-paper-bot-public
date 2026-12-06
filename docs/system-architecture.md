@@ -39,6 +39,6 @@ Historical plans in `docs/` may mention Binance; those documents describe earlie
 
 The deployment configuration can optionally attach functions to a VPC with NAT for static outbound access to exchange APIs. In that configuration, deployment tooling reads credentials from Secrets Manager and supplies them through Lambda configuration; it is not shown as a runtime Secrets Manager fetch. Terraform state and deployment configuration require appropriate access controls.
 
-This diagram describes service relationships in the deployment configuration, not the current live inventory, enabled schedules, or venue availability. The private deployment configuration is not included in this repository.
+The private deployment configuration is not included in this repository.
 
 AWS service symbols are from the [AWS Architecture Icons package](https://aws.amazon.com/architecture/icons/). AWS icons and trademarks belong to Amazon Web Services and are not covered by this repository’s MIT license.
