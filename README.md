@@ -4,6 +4,12 @@ A Kotlin/JVM system for crypto trading research, paper execution, and Coinbase p
 
 **Live execution can submit real orders.** Review the configuration and safety controls before connecting exchange credentials or deploying infrastructure.
 
+## Architecture
+
+![Trading and research architecture](docs/system-architecture.svg)
+
+[View the full-size diagram and architecture guide](docs/system-architecture.md).
+
 ## Requirements
 
 - Java 21
